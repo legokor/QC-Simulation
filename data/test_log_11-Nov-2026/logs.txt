@@ -1,0 +1,16 @@
+Teszt 1 paraméterek: 5s 0.2
+Teszt 2 paraméterek: 10s 0.5 - missing
+Teszt 3 paraméterek: 10s 0.5 
+Teszt 4 paraméterek: 15s 0.75 - missing
+Teszt 5 paraméterek: 15s 0.75
+Teszt 6 paraméterek: 15s 1.0
+Teszt 7 paraméterek: 15s 1.0
+Teszt 8 paraméterek: 15s 1.0
+Teszt 9 paraméterek: 15s 1.0 - csak 1es motor 
+Teszt 10 paraméterek: 15s 1.0 - csak 2es motor
+Teszt 11 paraméterek: 15s 1.0 - csak 3as motor
+Teszt 12 paraméterek: 15s 1.0 - csak 4es motor
+Teszt 13: 5s max 0.5, 11db lépcsőfok - fura newton data
+Teszt 14: 5s max 0.75, 9db lépcsőfok
+Teszt 15: 5s max 1.00, 9db lépcsőfok
+Opus 16: 16s max 0.75, boci boci tarka
